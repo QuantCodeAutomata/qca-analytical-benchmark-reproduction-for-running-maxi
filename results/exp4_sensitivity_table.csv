@@ -1,0 +1,8 @@
+Scenario,M1 Build%,M1 Cont%,M1 Prof%,M2 Build%,M2 Cont%,M2 Prof%
+Baseline,46.5,41.9,11.5,52.3,40.8,6.9
+A: Poisson,46.7,41.0,12.3,48.3,42.7,9.1
+B: Unif Timing,50.9,39.2,9.9,56.7,37.9,5.4
+C: Omit Largest,48.1,40.2,11.7,55.2,36.8,8.1
+D: +5% Funding,44.9,42.3,12.8,48.4,42.6,8.9
+E: Independence,46.5,41.9,11.5,50.9,43.2,5.9
+F: Rev-Rank Prof,46.5,41.9,11.5,46.0,35.7,18.3

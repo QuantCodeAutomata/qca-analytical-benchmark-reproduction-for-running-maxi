@@ -1,0 +1,17 @@
+Metric,Replicated,Target
+Training events,1718,344.0
+Count mean,190.9,190.4
+Count variance,1002.4,930.3
+Alpha (shape),44.9,49.0
+U_ref (M DKK),69.40,81.12
+U_ref SE,0.34,0.47
+Method 1 Build%,46.5,41.4
+Method 1 Cont%,41.9,47.3
+Method 1 Prof%,11.5,11.3
+Method 2 Build%,52.3,44.7
+Method 2 Cont%,40.8,47.5
+Method 2 Prof%,6.9,7.8
+M1 equal incr%,9.1,7.1
+M1 EC incr%,0.7,1.7
+M2 equal incr%,14.1,14.7
+M2 EC incr%,0.0,1.9
